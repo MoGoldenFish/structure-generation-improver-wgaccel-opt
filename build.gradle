@@ -1,0 +1,58 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+group = 'com.vivideru.sgi'
+version = '2.1.3-wgaccel-opt'
+
+base {
+    archivesName = 'structure_generation_improver'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+neoForge {
+    version = '21.1.268'
+
+    mods {
+        structure_generation_improver {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
+}
+
+jar {
+    manifest {
+        attributes([
+                'Specification-Title'   : 'Structure Generation Improver',
+                'Specification-Vendor'  : 'Vivideru',
+                'Specification-Version' : '1',
+                'Implementation-Title'  : 'Structure Generation Improver',
+                'Implementation-Version': project.version,
+                'Implementation-Vendor' : 'Vivideru',
+        ])
+    }
+}

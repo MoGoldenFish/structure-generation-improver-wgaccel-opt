@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="structure_generation_improver"
+version="2.1.3"
+displayName="Structure Generation Improver (WGAccel Optimized)"
+authors="Vivideru"
+description='''Blends the terrain around generated structures: fills the cavities under them and raises natural slopes around their edges. Optimized for WGAccel GPU worldgen and FreeTerraForged.'''
+
+[[mixins]]
+config="structure_generation_improver.mixins.json"
+
+[[dependencies.structure_generation_improver]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.structure_generation_improver]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

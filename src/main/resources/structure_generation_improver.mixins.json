@@ -1,0 +1,37 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.vivideru.sgi.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.vivideru.sgi.mixin.SgiMixinPlugin",
+  "mixins": [
+    "ChunkGeneratorMixin",
+    "TemplateStructurePieceAccessor",
+    "JigsawStructureAccessor",
+    "StructureTemplateAccessor",
+    "SinglePoolElementInvoker",
+    "PoolElementStructurePieceAccessor",
+    "NoiseBasedChunkGeneratorAccessor",
+    "NoiseBasedChunkGeneratorInvoker",
+    "NoiseBasedChunkGeneratorMixin",
+    "NoiseChunkAccessor",
+    "CarvingMaskAccessor",
+    "WorldCarverInvoker",
+    "CanyonWorldCarverMixin",
+    "SurfaceRulesContextMixin",
+    "ChunkAccessMixin",
+    "compat.WgaModTerrainMixin",
+    "compat.WgaGpuNoiseFillMixin",
+    "compat.WgaGpuSurfaceMixin",
+    "compat.WgaSurfaceAheadMixin",
+    "compat.FtfRoadsJigsawFastMixin",
+    "compat.FtfRoadsRegenMixin",
+    "compat.FtfRoadsRoadBanksMixin",
+    "compat.FtfRoadsBridgeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [],
+  "server": []
+}
